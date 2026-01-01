@@ -1,0 +1,10 @@
+{
+    "Test": {
+        "phone": "123456789",
+        "email": "email.com"
+    },
+    "Go": {
+        "phone": "0987654321",
+        "email": "go.com"
+    }
+}
